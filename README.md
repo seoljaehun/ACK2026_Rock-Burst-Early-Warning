@@ -265,29 +265,29 @@ CTPF는 스펙트로그램 단독 모델 대비 PR-AUC가 **0.1484점(약 25.3%)
 ```text
 ACK2026_Rock-Burst-Early-Warning/
 ├── src/
-│   ├── config.py                     # 실험 설정
-│   ├── data.py                       # 데이터 로딩 및 전처리
-│   ├── splitting.py                  # 파괴 사이클 기반 데이터 분할
-│   ├── models.py                     # CTPF 및 비교 모델·손실 함수
-│   ├── trainer.py                    # 학습 및 평가
-│   ├── metrics.py                    # 평가 지표
-│   ├── step0_download.py             # 데이터 준비
-│   ├── step1_build_dataset.py        # 스펙트로그램 및 상태 특징 생성
-│   ├── step2_tune.py                 # 하이퍼파라미터 탐색
-│   ├── step2b_classical_baseline.py   # 고전 모델 비교
-│   ├── step3_train_eval.py           # 모델 학습 및 성능 평가
-│   ├── step4_stats.py                # 통계 검정
-│   ├── step5_ablation.py             # 제거 실험
-│   ├── step6_figures.py              # 결과 시각화
-│   ├── step7_xai_latency.py          # 어텐션 및 지연시간 분석
-│   ├── step8_diagnostics.py          # 추가 진단
-│   ├── step9_operating_analysis.py   # 공통 FAR 비교
-│   └── run_all.py                    # 전체 실험 파이프라인
-├── Artifacts/                        # 학습 가중치 및 예측 캐시
-├── results/                          # 실험·통계·민감도 결과
-├── docs/figures/                     # 실험 결과 그림(PDF)
-├── Image_Data/                       # README 설명 이미지
-├── Reference/                        # 참고문헌
+│   ├── config.py                     
+│   ├── data.py                       
+│   ├── splitting.py                 
+│   ├── models.py                    
+│   ├── trainer.py                    
+│   ├── metrics.py                    
+│   ├── step0_download.py             
+│   ├── step1_build_dataset.py       
+│   ├── step2_tune.py                 
+│   ├── step2b_classical_baseline.py   
+│   ├── step3_train_eval.py           
+│   ├── step4_stats.py                
+│   ├── step5_ablation.py             
+│   ├── step6_figures.py              
+│   ├── step7_xai_latency.py          
+│   ├── step8_diagnostics.py          
+│   ├── step9_operating_analysis.py  
+│   └── run_all.py                    
+├── Artifacts/                        
+├── results/                          
+├── docs/figures/                     
+├── Image_Data/                       
+├── Reference/                        
 └── README.md
 ```
 
