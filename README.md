@@ -128,9 +128,9 @@ $$
 | Test | 3 | 838 |
 | **Total** | **16** | **4,131** |
 
-</div>
-
 <sub>공개 결과 파일 <a href="results/split_summary.json">split_summary.json</a> 기준.</sub>
+
+</div>
 
 ### Training & Evaluation Protocol
 
@@ -315,4 +315,4 @@ Jisung Jung, **Jaehoon Seol**, Gabeen Kim, Gyuwon Lee, JunSeok Oh, Younggyun Kim
 
 ## References
 
-- [Full reference list](Reference/참고문헌.md)
+- [Full reference list](Reference/reference.md)
